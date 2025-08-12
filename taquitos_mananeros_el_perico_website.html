@@ -1,0 +1,112 @@
+<!--
+Archivo: Taquitos_Mananeros_El_Perico_Website.html
+Descripción: Página de una sola página (single-file) para el anuncio y próxima apertura de
+"Taquitos Mañaneros El Perico". Edita textos, horarios, y enlaces donde veas "REEMPLAZAR".
+Instrucciones rápidas:
+ - Cambia la imagen del logo en el src del <img id="logo"> por tu archivo real.
+ - Para publicar, sube este archivo a tu hosting o GitHub Pages.
+-->
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taquitos Mañaneros El Perico — Próximamente</title>
+  <meta name="description" content="Próximamente: Taquitos Mañaneros El Perico. Desayunos 8:00–12:00. Chicharrón en salsa verde, pechuga empanizada y bisteces a la mexicana.">
+  <link rel="icon" href="#">
+  <style>
+    :root{ --bg:#ff5a2b; --accent:#ffd24d; --card:#fff3e6; --text:#2b2b2b; }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:linear-gradient(180deg,#ff6a37 0%, #ff4a1a 100%); color:var(--text);}
+    .container{max-width:980px;margin:28px auto;padding:20px}
+    header{display:flex;align-items:center;gap:18px}
+    #logo{width:96px;height:96px;border-radius:12px;object-fit:cover;border:4px solid rgba(255,255,255,0.15);background:#fff}
+    h1{margin:0;font-size:28px;line-height:1.05;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,0.06)}
+    .badge{display:inline-block;background:rgba(255,255,255,0.15);color:#fff;padding:6px 12px;border-radius:999px;font-weight:700;margin-top:8px}
+
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;margin-top:18px}
+    .card{background:var(--card);padding:18px;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,0.12)}
+    .menu-grid{display:flex;flex-direction:column;gap:12px}
+    .menu-item{display:flex;align-items:center;gap:12px}
+    .menu-emoji{font-size:28px}
+    .hours{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+
+    .cta{display:flex;gap:10px;margin-top:12px}
+    .btn{padding:12px 16px;border-radius:12px;font-weight:700;border:none;cursor:pointer}
+    .btn-primary{background:var(--text);color:#fff}
+    .btn-outline{background:transparent;color:#fff;border:2px solid rgba(255,255,255,0.35)}
+
+    footer{margin-top:18px;color:rgba(255,255,255,0.95);text-align:center}
+
+    /* responsive */
+    @media(min-width:720px){
+      .hero{grid-template-columns:1fr 360px}
+      h1{font-size:34px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img id="logo" src="/assets/perico-logo.png" alt="Logo El Perico">
+      <div>
+        <h1>🌮🐦 Taquitos Mañaneros <strong>El Perico</strong></h1>
+        <div class="badge">¡Próximamente! · Horario 8:00 AM – 12:00 PM</div>
+      </div>
+    </header>
+
+    <main class="hero">
+      <!-- Left column: info -->
+      <section>
+        <div class="card">
+          <h2 style="margin-top:0">🔥 Desayunos que despiertan</h2>
+          <p style="margin:6px 0 12px">Muy pronto abriremos nuestras puertas. Ven a probar tortillas hechas a mano y guisos caseros con sazón de la abuela. Síguenos para no perder la fecha de apertura.</p>
+
+          <div class="menu-grid">
+            <div class="menu-item"><div class="menu-emoji">🥘</div><div><strong>Chicharrón en salsa verde</strong><div style="font-size:13px;opacity:0.8">Salsa fresca, cilantro y limón</div></div></div>
+            <div class="menu-item"><div class="menu-emoji">🍗</div><div><strong>Pechuga de pollo empanizada</strong><div style="font-size:13px;opacity:0.8">Crujiente y jugosa</div></div></div>
+            <div class="menu-item"><div class="menu-emoji">🥩</div><div><strong>Bisteces a la mexicana</strong><div style="font-size:13px;opacity:0.8">Con cebolla, jitomate y chile</div></div></div>
+          </div>
+
+          <div style="margin-top:12px" class="hours">
+            <div style="background:rgba(0,0,0,0.06);padding:8px 10px;border-radius:10px;">🕗 <strong>Horario:</strong> 8:00 AM – 12:00 PM</div>
+            <div style="background:rgba(0,0,0,0.06);padding:8px 10px;border-radius:10px;">📍 <strong>Dirección:</strong> REEMPLAZAR dirección</div>
+          </div>
+
+          <div class="cta">
+            <button class="btn btn-primary" onclick="location.href='tel:REEMPLAZAR'">📞 Pedidos / Info</button>
+            <button class="btn btn-outline" onclick="location.href='https://www.instagram.com/REEMPLAZAR'">📸 Síguenos</button>
+          </div>
+
+          <p style="margin-top:10px;font-size:13px;opacity:0.85">¿Quieres que te avisemos cuando abramos? Deja tu número o manda un DM.</p>
+        </div>
+
+        <div style="margin-top:12px;display:flex;gap:12px;flex-wrap:wrap">
+          <div style="flex:1;min-width:200px;background:rgba(255,255,255,0.06);padding:12px;border-radius:10px;color:#fff">🔥 <strong>Promo apertura</strong><br> REEMPLAZAR PROMO</div>
+          <div style="flex:1;min-width:200px;background:rgba(255,255,255,0.06);padding:12px;border-radius:10px;color:#fff">⏳ <strong>Sigue la fecha</strong><br> Publicaremos el día exacto en IG</div>
+        </div>
+      </section>
+
+      <!-- Right column: poster / image -->
+      <aside>
+        <div style="position:sticky;top:20px">
+          <img src="/assets/perico-poster.png" alt="Poster El Perico" style="width:100%;border-radius:12px;display:block;box-shadow:0 12px 30px rgba(0,0,0,0.25)">
+          <div style="margin-top:10px;background:rgba(255,255,255,0.95);padding:10px;border-radius:10px;text-align:center;font-weight:700">¡Prepárate… el desayuno jamás volverá a ser igual! ✨</div>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div style="max-width:700px;margin:14px auto">© <strong>Taquitos Mañaneros El Perico</strong> · REEMPLAZAR año · Contacto: REEMPLAZAR teléfono</div>
+    </footer>
+  </div>
+
+  <!-- Opcional: snippet para compartir en redes (no funciona en archivo local sin servidor) -->
+  <script>
+    // Personaliza la phone, instagram y la ruta de las imágenes aquí
+    // Ejemplo:
+    // document.querySelector('.btn-primary').onclick = () => location.href = 'tel:+529615733868';
+  </script>
+</body>
+</html>
